@@ -5,7 +5,7 @@ import joblib
 # Load trained model
 model = joblib.load("student_result_model.joblib")
 # Application title
-st.title("Student Result Prediction System")
+st.title("st.caption("Anurag Mishra | Admission No: 25SCSE1690192")")
 st.write(
  "Enter the student's academic details "
  "to predict the final result."
